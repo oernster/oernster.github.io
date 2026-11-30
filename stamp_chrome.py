@@ -35,8 +35,8 @@ SECTIONS = (
     ("applications.html", "Applications"),
     ("decision-architecture.html", "Decision Architecture"),
     ("evergence.html", "Evergence"),
+    ("applied-engineering.html", "Applied Engineering"),
     ("tooling.html", "Tooling"),
-    ("workshop.html", "Workshop"),
     ("principles.html", "Engineering Principles"),
     ("commercial-licensing.html", "Licensing"),
 )

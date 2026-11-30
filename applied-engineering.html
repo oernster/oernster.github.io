@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Applied Engineering &middot; Oliver Ernster</title>
+  <meta name="description" content="Practical engineering across hardware, firmware, software and physical manufacturing: an extensively modified Voron Trident 350, the software that monitors it and a public 3D printing knowledge base.">
+  <link rel="canonical" href="https://ernster.dev/applied-engineering.html">
+  <meta name="theme-color" content="#0b0f14">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oliver Ernster">
+  <meta property="og:url" content="https://ernster.dev/applied-engineering.html">
+  <meta property="og:title" content="Applied Engineering &middot; Oliver Ernster">
+  <meta property="og:description" content="Practical engineering across hardware, firmware, software and physical manufacturing: an extensively modified Voron Trident 350, the software that monitors it and a public 3D printing knowledge base.">
+  <meta property="og:image" content="https://ernster.dev/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="ernster.dev portfolio card with amber space station emblem">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Applied Engineering &middot; Oliver Ernster">
+  <meta name="twitter:description" content="Practical engineering across hardware, firmware, software and physical manufacturing: an extensively modified Voron Trident 350, the software that monitors it and a public 3D printing knowledge base.">
+  <meta name="twitter:image" content="https://ernster.dev/assets/og-card.png">
+  <link rel="stylesheet" href="styles.css">
+<script>window.goatcounter = {path: function (p) { return location.host + p }}</script>
+<script data-goatcounter="https://oernster.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="inner">
+      <a class="brand" href="./"><img src="assets/ernster-home-76.png" alt="" width="22" height="22">ernster.dev</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="./">Home</a>
+        <a href="applications.html">Applications</a>
+        <a href="decision-architecture.html">Decision Architecture</a>
+        <a href="evergence.html">Evergence</a>
+        <a href="applied-engineering.html" aria-current="page">Applied Engineering</a>
+        <a href="tooling.html">Tooling</a>
+        <a href="principles.html">Engineering Principles</a>
+        <a class="has-ic" href="commercial-licensing.html"><img src="assets/ernster-commercial-licensing-76.png" alt="" width="16" height="16">Licensing</a>
+        <span class="sep" aria-hidden="true"></span>
+        <a class="util" href="assets/CV-OliverErnster.pdf" title="Two-page CV (PDF)"><img src="assets/download-arrow-76.png" alt="" width="16" height="16">CV</a>
+        <a class="util" href="https://github.com/oernster" title="github.com/oernster, the full collection of source"><img src="assets/github.svg" alt="" width="16" height="16">GitHub</a>
+        <a class="util icon-only" href="https://www.linkedin.com/in/oliverernster" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="pagehead">
+      <h1 class="titled"><span class="ic"><img src="assets/ernster-applied-engineering-76.png" alt="" width="38" height="38"></span>Applied Engineering</h1>
+      <p class="lede">Practical engineering across hardware, firmware, software and physical manufacturing, supported by experimentation, instrumentation and continuous improvement.</p>
+      <p class="lede">It covers 3D printing and additive manufacturing, mechanical and electrical systems integration, computer-aided design, embedded systems and firmware, instrumentation and telemetry, engineering automation and technical documentation.</p>
+    </div>
+
+    <h2 class="section" id="trident">The Voron Trident 350</h2>
+    <p class="section-note">Built from a Formbot kit, then rebuilt piece by piece. The interest is less in any single part than in how the parts constrain each other: external stepper drivers need cooling of their own, a heated chamber reaches the electronics and a sensor is only worth fitting if something reads it. The full parts list is on the <a href="https://ernster.dev/3D-printing-info/printers/voron-trident-350.html">build sheet</a>.</p>
+
+    <section class="feature" aria-label="The Trident's subsystems">
+      <div class="feature-media">
+        <figure class="shot">
+          <img src="assets/vt350.webp" width="720" height="960" alt="The Voron Trident 350 seen from the front: a clear-panelled enclosure with blue and red printed parts, the toolhead on its gantry above a textured bed, the display and control knob at the base and the printer standing on a granite slab." loading="lazy" decoding="async">
+          <figcaption>The Trident in its enclosure.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/vt350-toolhead.webp" width="720" height="960" alt="The Trident's toolhead close up: the CNC extruder on top, a blue printed fan cover at the front and the umbilical cable with the filament tube arcing back over the gantry." loading="lazy" decoding="async">
+          <figcaption>The toolhead on its gantry.</figcaption>
+        </figure>
+      </div>
+      <div class="dive-grid">
+        <div class="dive-part">
+          <h3>Motion</h3>
+          <p>48V motion: Mellow 2504ac motors on A and B through two external Mellow TMC5160 drivers, with a 48V Meanwell supply beside the 24V one. CNC XY joints and A/B motor mounts, titanium backers on the X and Y axes and 6mm Gates GT2 belts.</p>
+        </div>
+        <div class="dive-part">
+          <h3>Extrusion</h3>
+          <p>A Hypernova toolhead carrying a high-flow UHF Rapido v2 Plus hotend with a PT1000 sensor, a 0.5mm Bozzle nozzle and a CNC Mini Sherpa extruder.</p>
+        </div>
+        <div class="dive-part">
+          <h3>Bed measurement</h3>
+          <p>A Cartographer v3 contactless probe with an on-board ADXL345 accelerometer, on a CNC mount. Z tilt runs as a calibrated, faster variant.</p>
+        </div>
+        <div class="dive-part">
+          <h3>Instrumentation and thermal management</h3>
+          <p>PT1000 sensors on the chamber and the internals, beside the temperatures the controller, toolhead board, host computer and probe report for themselves. The controller fans run under PID control against the controller's temperature; two bed fans and a Nevermore Micro v6 filter are switched by macros; the start macro waits for the chamber to heat soak.</p>
+        </div>
+        <div class="dive-part">
+          <h3>Host and firmware</h3>
+          <p>A GMKtec NucBox runs the Linux host for Kalico, the Klipper fork the printer now uses, with Moonraker beside it. Tuning runs through Shake&amp;Tune, Klipper Auto Speed and TMC Autotune.</p>
+        </div>
+        <div class="dive-part">
+          <h3>Monitoring</h3>
+          <p><a href="https://github.com/oernster/3D-Printer-Launcher"><strong>3D Printer Launcher</strong></a> starts a dashboard that reads the printer's sensors from Moonraker and serves them as a page OBS Studio shows as a live overlay.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof" aria-labelledby="connect-heading">
+      <h2 class="section" id="connect-heading">How the pieces connect</h2>
+      <p class="proof-lead">The machine, its configuration, the monitoring software and the documentation are four views of one system. Each names the same parts, so each can be checked against the others.</p>
+      <div class="stats">
+        <div class="stat">
+          <div class="figure">The printer</div>
+          <p class="cap">Temperature readings from the hotend, bed, chamber, internals, controller, toolhead board, host and probe.</p>
+        </div>
+        <div class="stat">
+          <div class="figure">The configuration</div>
+          <p class="cap">The Kalico configuration in the public VT350 repository defines every sensor, fan and macro by name.</p>
+        </div>
+        <div class="stat">
+          <div class="figure">The monitoring software</div>
+          <p class="cap">The launcher's dashboard queries those same names from Moonraker and hands them to OBS Studio.</p>
+        </div>
+        <div class="stat">
+          <div class="figure">The documentation</div>
+          <p class="cap">The knowledge base records the build, the parts and the configuration for anyone building their own.</p>
+        </div>
+      </div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="assets/vt350-obs-telemetry.webp" width="960" height="724" alt="The live overlay: the printer's webcam view of the toolhead above the bed, with a dashboard panel titled Voron Trident 350 listing extruder, heater bed, chamber, MCU, internals, NucBox, NH36 and Cartographer temperatures and the part cooling fan speed." loading="lazy" decoding="async">
+          <figcaption>The dashboard's readings over the webcam view in OBS Studio. The printer's network address is blurred.</figcaption>
+        </figure>
+        <figure class="shot screen">
+          <img src="assets/3d-printer-launcher-screen.webp" width="493" height="505" alt="3D Printer Launcher in its dark theme: Start all, Stop all and Manage printers buttons above three cards, Qidi Temps running, Qidi Webcamd restart stopped and Voron Trident 350 running, each with Open log and Open folder buttons." loading="lazy" decoding="async">
+          <figcaption>3D Printer Launcher running the Trident's dashboard beside the Qidi tools. More on <a href="https://ernster.dev/3D-Printer-Launcher/">its own site</a>.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <h2 class="section" id="resources">Resources</h2>
+    <p class="section-note">The knowledge base, the machine's own documentation and the source behind both.</p>
+    <div class="grid">
+      <a class="card wide" href="https://ernster.dev/3D-printing-info/">
+        <span class="ic"><img src="assets/3d-printing-info.png" alt="" width="38" height="38"></span>
+        <span class="body">
+          <span class="t">3D Printing Knowledge Base</span>
+          <span class="d">A publicly accessible engineering knowledge base covering printer construction, modifications, configuration, calibration, troubleshooting, equipment and technical resources.</span>
+        </span>
+      </a>
+      <a class="card" href="https://ernster.dev/3D-printing-info/printers/voron-trident-350.html">
+        <span class="ic mono" aria-hidden="true">VT</span>
+        <span class="body">
+          <span class="t">Voron Trident 350</span>
+          <span class="d">Detailed documentation of the machine, its architecture, modifications and supporting systems.</span>
+        </span>
+      </a>
+      <a class="card" href="https://github.com/oernster/3D-Printer-Launcher">
+        <span class="ic"><img src="assets/3d-printer-launcher.png" alt="" width="38" height="38"></span>
+        <span class="body">
+          <span class="t">3D Printer Launcher <span class="ext">&#8599;</span></span>
+          <span class="d">Custom software for managing printer monitoring services and providing live telemetry suitable for integration with OBS Studio.</span>
+        </span>
+      </a>
+      <a class="card" href="https://github.com/oernster/3D-printing-info">
+        <span class="ic"><img src="assets/github.svg" alt="" width="38" height="38"></span>
+        <span class="body">
+          <span class="t">Source documentation <span class="ext">&#8599;</span></span>
+          <span class="d">The underlying open-source technical documentation and associated resources.</span>
+        </span>
+      </a>
+      <a class="card" href="https://github.com/oernster/VT350">
+        <span class="ic"><img src="assets/github.svg" alt="" width="38" height="38"></span>
+        <span class="body">
+          <span class="t">VT350 configuration <span class="ext">&#8599;</span></span>
+          <span class="d">The complete, current Kalico configuration for the Trident: sensors, fans, macros and calibration.</span>
+        </span>
+      </a>
+    </div>
+
+    <aside class="support" aria-label="Supporting this work">
+      <a class="support-mark" href="commercial-licensing.html#donate" tabindex="-1" aria-hidden="true"><img src="assets/donate.png" alt="" width="133" height="116"></a>
+      <p>Everything here is free and stays free. If something saved you an afternoon, a <a href="commercial-licensing.html#donate">donation</a> supports its upkeep.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="row">
+      <a href="./">Back to home</a>
+      <a href="https://www.crankthecode.com">crankthecode.com</a>
+      <a href="https://github.com/oernster">github.com/oernster</a>
+      <a href="https://www.linkedin.com/in/oliverernster" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </footer>
+</body>
+</html>

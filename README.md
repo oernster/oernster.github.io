@@ -1,6 +1,6 @@
 # ernster.dev
 
-The hand-built static profile hub at [ernster.dev](https://ernster.dev): the entry point to my (Oliver Ernster) public work. The home page leads with two deep dives (applications, Decision Architecture); Evergence has a section page of its own, linking the book and carrying the two civic documents beside it; the MMSP specification and Meridian sit on the Applications page alongside the shipped apps, libraries and tooling have their own page and the Workshop hub gathers the side interests (3D printing, gaming).
+The hand-built static profile hub at [ernster.dev](https://ernster.dev): the entry point to my (Oliver Ernster) public work. The home page leads with three deep dives (applications, Decision Architecture, applied engineering); Evergence has a section page of its own, linking the book and carrying the two civic documents beside it; the MMSP specification and Meridian sit on the Applications page alongside the shipped apps, with the gaming tools reached from a section there; libraries and tooling have their own page and Applied Engineering carries the Voron Trident 350, its monitoring software and the 3D printing knowledge base. The old Workshop and 3D printing pages remain as redirects.
 
 ## Who this is for
 
@@ -22,7 +22,7 @@ This repository owns the host root, so it carries the crawler surface for every 
 
 - `robots.txt`: the single robots file for the host (crawlers read it only at the root).
 - `sitemap.xml`: the hub sitemap listing the hub pages and every page of every project site on the host bar one. Project repositories ship no sitemap or robots of their own; when a project site gains a page, its URL is added here. The exception is 3D-printing-info, whose build generates its own `docs/sitemap.xml`; `robots.txt` names it beside the hub sitemap, so its URLs are not repeated here. `snarkapi/` is not listed either: it holds a copy of the SnarkAPI product pages, maintained here by hand, whose canonical home is snarkapi.com and whose own sitemap lists them.
-- Every page carries a canonical URL. The content pages also carry Open Graph and Twitter card metadata; the redirect stubs (`other.html`, `standards.html` and the pages under `fulcrum/`, which send the old ernster.dev/fulcrum/ addresses on to decitect.com) carry only a canonical pointing at their destination. The home page carries Person and WebSite JSON-LD and the Google site verification tag.
+- Every page carries a canonical URL. The content pages also carry Open Graph and Twitter card metadata; the redirect stubs (`other.html`, `standards.html`, `workshop.html`, `printing.html` and the pages under `fulcrum/`, which send the old ernster.dev/fulcrum/ addresses on to decitect.com) carry only a canonical pointing at their destination. The home page carries Person and WebSite JSON-LD and the Google site verification tag.
 
 ## Licence
 

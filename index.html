@@ -72,8 +72,8 @@
         <a href="applications.html">Applications</a>
         <a href="decision-architecture.html">Decision Architecture</a>
         <a href="evergence.html">Evergence</a>
+        <a href="applied-engineering.html">Applied Engineering</a>
         <a href="tooling.html">Tooling</a>
-        <a href="workshop.html">Workshop</a>
         <a href="principles.html">Engineering Principles</a>
         <a class="has-ic" href="commercial-licensing.html"><img src="assets/ernster-commercial-licensing-76.png" alt="" width="16" height="16">Licensing</a>
         <span class="sep" aria-hidden="true"></span>
@@ -120,20 +120,20 @@
           <span class="d">The four books, Decitect and Simquence.</span>
           <span class="go" aria-hidden="true">Open &rarr;</span>
         </a>
+        <a class="sign" href="applied-engineering.html">
+          <span class="sign-head">
+            <span class="ic"><img src="assets/ernster-applied-engineering-76.png" alt="" width="38" height="38"></span>
+            <span class="t">Applied Engineering</span>
+          </span>
+          <span class="d">A rebuilt Voron Trident 350, its monitoring software and a public 3D printing knowledge base.</span>
+          <span class="go" aria-hidden="true">Open &rarr;</span>
+        </a>
         <a class="sign" href="tooling.html">
           <span class="sign-head">
             <span class="ic"><img src="assets/ernster-libraries-tooling-76.png" alt="" width="38" height="38"></span>
             <span class="t">Libraries &amp; tooling</span>
           </span>
           <span class="d">TrellisDB, Locus, BuildPilot, ScreenState and the rest.</span>
-          <span class="go" aria-hidden="true">Open &rarr;</span>
-        </a>
-        <a class="sign" href="workshop.html">
-          <span class="sign-head">
-            <span class="ic"><img src="assets/ernster-workshop-76.png" alt="" width="38" height="38"></span>
-            <span class="t">Workshop</span>
-          </span>
-          <span class="d">3D printing and gaming, with the tools built around them.</span>
           <span class="go" aria-hidden="true">Open &rarr;</span>
         </a>
         <a class="sign wide" href="principles.html">
@@ -148,7 +148,7 @@
     </nav>
 
     <h2 class="section">The work, in depth</h2>
-    <p class="section-note">Two areas of work, four questions each: what was hard, what was chosen, what it costs and what proved it. The rules the applications share, with the code that holds each one, are on the <a href="principles.html">Engineering Principles</a> page.</p>
+    <p class="section-note">Three areas of work, four questions each: what was hard, what was chosen, what it costs and what proved it. The rules the applications share, with the code that holds each one, are on the <a href="principles.html">Engineering Principles</a> page.</p>
 
     <section class="dive" aria-labelledby="dive-apps">
       <div class="dive-head">
@@ -206,6 +206,35 @@
         </div>
       </div>
       <p class="dive-link"><a class="go" href="decision-architecture.html">Go to Decision Architecture &rarr;</a><span>Decitect, Simquence, the website and the book series</span></p>
+    </section>
+
+    <section class="dive" aria-labelledby="dive-ae">
+      <div class="dive-head">
+        <span class="ic"><img src="assets/ernster-applied-engineering-76.png" alt="" width="38" height="38"></span>
+        <div>
+          <h3 id="dive-ae">Applied Engineering</h3>
+          <p class="dive-intro">From software to physical systems: integrating mechanical, electrical, thermal and software systems into practical, instrumented and maintainable engineering, centred on a rebuilt <a href="https://ernster.dev/3D-printing-info/printers/voron-trident-350.html"><strong>Voron Trident 350</strong></a>.</p>
+        </div>
+      </div>
+      <div class="dive-grid">
+        <div class="dive-part">
+          <h4>The hard problem</h4>
+          <p>Reliable physical manufacturing depends on mechanics, motion control, electronics, firmware, thermal management and software working together. An improvement to one subsystem has to be judged by how the whole machine behaves.</p>
+        </div>
+        <div class="dive-part">
+          <h4>The decision</h4>
+          <p>Open, extensible architecture with replaceable components, extensive instrumentation and custom monitoring software. Practical experiment, measurement and iterative refinement inform each change.</p>
+        </div>
+        <div class="dive-part">
+          <h4>The trade-off accepted</h4>
+          <p>More engineering complexity; the integration and its maintenance are mine to carry. In exchange: transparency, control, repairability and extensibility.</p>
+        </div>
+        <div class="dive-part">
+          <h4>The evidence</h4>
+          <p>The Trident runs 48V motion through external drivers on upgraded mechanics, with temperature sensing across chamber, internals and host, Kalico firmware and thermal management. <a href="https://github.com/oernster/3D-Printer-Launcher"><strong>3D Printer Launcher</strong></a> puts those readings live into OBS. The <a href="https://ernster.dev/3D-printing-info/"><strong>3D printing knowledge base</strong></a> documents the equipment, configuration, modifications and troubleshooting in public.</p>
+        </div>
+      </div>
+      <p class="dive-link"><a class="go" href="applied-engineering.html">Go to Applied Engineering &rarr;</a><span>The Trident build, its monitoring software and the knowledge base</span></p>
     </section>
   </main>
 
