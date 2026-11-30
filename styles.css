@@ -348,6 +348,9 @@ a.sign.wide { grid-column: 1 / -1; }
   .feature-media { max-width: 560px; }
 }
 .feature .dive-grid { margin-top: 0; }
+/* Each column stacks its own notes, so a long note on one side does not open
+   a gap under the shorter one beside it, as grid rows would. */
+.dive-col { display: grid; gap: 14px; align-content: start; }
 .shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); }
 .shot figcaption { color: var(--muted); font-size: 13.5px; margin-top: 8px; }
 .shot figcaption a { color: var(--text); }

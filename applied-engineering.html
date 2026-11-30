@@ -72,29 +72,33 @@
         </figure>
       </div>
       <div class="dive-grid">
+        <div class="dive-col">
         <div class="dive-part">
           <h3>Motion</h3>
           <p>48V motion: Mellow 2504ac motors on A and B through two external Mellow TMC5160 drivers, with a 48V Meanwell supply beside the 24V one. CNC XY joints and A/B motor mounts, titanium backers on the X and Y axes and 6mm Gates GT2 belts.</p>
-        </div>
-        <div class="dive-part">
-          <h3>Extrusion</h3>
-          <p>A Hypernova toolhead carrying a high-flow UHF Rapido v2 Plus hotend with a PT1000 sensor, a 0.5mm Bozzle nozzle and a CNC Mini Sherpa extruder.</p>
         </div>
         <div class="dive-part">
           <h3>Bed measurement</h3>
           <p>A Cartographer v3 contactless probe with an on-board ADXL345 accelerometer, on a CNC mount. Z tilt runs as a calibrated, faster variant.</p>
         </div>
         <div class="dive-part">
+          <h3>Host and firmware</h3>
+          <p>A GMKtec NucBox runs the Linux host for Kalico, the Klipper fork the printer now uses, with Moonraker beside it. Tuning runs through Shake&amp;Tune, Klipper Auto Speed and TMC Autotune.</p>
+        </div>
+        </div>
+        <div class="dive-col">
+        <div class="dive-part">
+          <h3>Extrusion</h3>
+          <p>A Hypernova toolhead carrying a high-flow UHF Rapido v2 Plus hotend with a PT1000 sensor, a 0.5mm Bozzle nozzle and a CNC Mini Sherpa extruder.</p>
+        </div>
+        <div class="dive-part">
           <h3>Instrumentation and thermal management</h3>
           <p>PT1000 sensors on the chamber and the internals, beside the temperatures the controller, toolhead board, host computer and probe report for themselves. The controller fans run under PID control against the controller's temperature; two bed fans and a Nevermore Micro v6 filter are switched by macros; the start macro waits for the chamber to heat soak.</p>
         </div>
         <div class="dive-part">
-          <h3>Host and firmware</h3>
-          <p>A GMKtec NucBox runs the Linux host for Kalico, the Klipper fork the printer now uses, with Moonraker beside it. Tuning runs through Shake&amp;Tune, Klipper Auto Speed and TMC Autotune.</p>
-        </div>
-        <div class="dive-part">
           <h3>Monitoring</h3>
           <p><a href="https://github.com/oernster/3D-Printer-Launcher"><strong>3D Printer Launcher</strong></a> starts a dashboard that reads the printer's sensors from Moonraker and serves them as a page OBS Studio shows as a live overlay.</p>
+        </div>
         </div>
       </div>
     </section>
