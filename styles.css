@@ -281,12 +281,6 @@ a.sign.wide { grid-column: 1 / -1; }
 /* Two signposts that share a row of the four-column grid; on the two-column
    grid each takes one column, so they stay side by side. */
 @media (min-width: 1001px) { a.sign.half { grid-column: span 2; } }
-/* A signpost onto several sites: the panel itself is no link, each door is. */
-.doors { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; }
-.doors .go { margin-top: 0; padding: 8px 14px 8px 10px; }
-.doors .go img { border-radius: 5px; }
-.doors .go:hover { background: var(--accent); }
-.doors .go:focus-visible { background: var(--accent); outline: 2px solid var(--text); outline-offset: 2px; }
 
 /* Visible placeholder for any deep-dive claim that cannot be sourced from
    existing copy. Loud on purpose: it must never survive to a release. */
