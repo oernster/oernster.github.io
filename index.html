@@ -156,7 +156,7 @@
     </nav>
 
     <h2 class="section">The work, in depth</h2>
-    <p class="section-note">Three areas of work, four questions each: what was hard, what was chosen, what it costs and what proved it. The rules the applications share, with the code that holds each one, are on the <a href="principles.html">Engineering Principles</a> page.</p>
+    <p class="section-note">Four areas of work, four questions each: what was hard, what was chosen, what it costs and what proved it. The rules the applications share, with the code that holds each one, are on the <a href="principles.html">Engineering Principles</a> page.</p>
 
     <section class="dive" aria-labelledby="dive-apps">
       <div class="dive-head">
@@ -243,6 +243,35 @@
         </div>
       </div>
       <p class="dive-link"><a class="go" href="applied-engineering.html">Go to Applied Engineering &rarr;</a><span>The Trident build, its monitoring software and the knowledge base</span></p>
+    </section>
+
+    <section class="dive" aria-labelledby="dive-eink">
+      <div class="dive-head">
+        <span class="ic"><img src="assets/remarkable-apps.svg" alt="" width="38" height="38"></span>
+        <div>
+          <h3 id="dive-eink">reMarkable Paper Pro (eInk) apps</h3>
+          <p class="dive-intro">Three apps for a colour e-ink tablet: <a href="https://ernster.dev/Inkquirer/"><strong>Inkquirer</strong></a>, a newspaper; <a href="https://ernster.dev/InkBoard/"><strong>InkBoard</strong></a>, a dashboard; <a href="https://ernster.dev/CurioVault/"><strong>CurioVault</strong></a>, an illustrated encyclopaedia.</p>
+        </div>
+      </div>
+      <div class="dive-grid">
+        <div class="dive-part">
+          <h4>The hard problem</h4>
+          <p>The tablet sleeps within seconds of the last touch and every program on it stops, so a dashboard left on a desk quietly goes out of date. Colour is no easier: in the default drawing mode, pure green came out grey.</p>
+        </div>
+        <div class="dive-part">
+          <h4>The decision</h4>
+          <p>Solve the tablet once. A <a href="https://github.com/oernster/reMarkablePro-common"><strong>shared Go module</strong></a> wakes it when work falls due, keeps it awake until the work is done, asks for full colour and turns the page as the tablet turns. Each app keeps its last good copy, so it still opens without Wi-Fi.</p>
+        </div>
+        <div class="dive-part">
+          <h4>The trade-off accepted</h4>
+          <p>The apps need developer mode; turning it on erases the tablet, so the guide starts with a backup. Waking for each refresh may use more battery; how much is still to be measured. Colours are kept to a few pure hues, because softer shades read as grey on the panel.</p>
+        </div>
+        <div class="dive-part">
+          <h4>The evidence</h4>
+          <p>The causes were measured on the tablet itself, not guessed. Pages are tested against saved reference images in landscape and portrait, a test fails if the tablet could sleep during a fetch and the core logic is held at 100% coverage before anything is built.</p>
+        </div>
+      </div>
+      <p class="dive-link"><a class="go" href="remarkable.html">Go to reMarkable apps &rarr;</a><span>Inkquirer, InkBoard and CurioVault</span></p>
     </section>
   </main>
 
