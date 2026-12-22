@@ -1,6 +1,6 @@
 # ernster.dev
 
-The hand-built static profile hub at [ernster.dev](https://ernster.dev): the entry point to my (Oliver Ernster) public work. The home page leads with three deep dives (applications, Decision Architecture, applied engineering); Evergence has a section page of its own, linking the book and carrying the two civic documents beside it; the MMSP specification and Meridian sit on the Applications page alongside the shipped apps, with the gaming tools reached from a section there; libraries and tooling have their own page and Applied Engineering carries the Voron Trident 350, its monitoring software and the 3D printing knowledge base. The old Workshop and 3D printing pages remain as redirects.
+The hand-built static profile hub at [ernster.dev](https://ernster.dev): the entry point to my (Oliver Ernster) public work. The home page leads with three deep dives (applications, Decision Architecture, applied engineering); Evergence has a section page of its own, linking the book and carrying the two civic documents beside it; the MMSP specification and Meridian sit on the Applications page alongside the shipped apps, with the gaming tools reached from a section there; libraries and tooling have their own page and Applied Engineering carries the Voron Trident 350, its monitoring software and the 3D printing knowledge base. A panel on the home page links straight to the sites of the reMarkable Paper Pro apps, Inkquirer and InkBoard. The old Workshop and 3D printing pages remain as redirects.
 
 ## Who this is for
 
