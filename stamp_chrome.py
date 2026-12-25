@@ -37,7 +37,7 @@ SECTIONS = (
     ("evergence.html", "Evergence"),
     ("applied-engineering.html", "Applied Engineering"),
     ("tooling.html", "Tooling"),
-    ("remarkable.html", "eInk apps"),
+    ("https://paperdev.ink/", "eInk apps"),
     ("principles.html", "Engineering Principles"),
     ("commercial-licensing.html", "Licensing"),
 )
