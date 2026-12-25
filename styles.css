@@ -305,6 +305,9 @@ a.sign.wide { grid-column: 1 / -1; }
 .support p a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border); }
 .support p a:hover, .support p a:focus-visible { color: var(--accent); border-bottom-color: var(--accent); outline: none; }
 
+/* A list inside a list item, stepped in from the item it belongs to. */
+.nested { padding-left: 20px; }
+
 /* The projects on the commercial licensing page: each project's own icon, the
    same mark its Applications or Tooling card carries, beside its name and
    licence. Drawn small so the list still reads as a list rather than a grid. */

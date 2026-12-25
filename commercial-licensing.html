@@ -90,7 +90,14 @@
       </p>
       <ul>
         <li>The Python desktop applications use PySide6 (Qt for Python) under the LGPL-3.0. Its conditions still apply to it; The Qt Company sells its own commercial licence for Qt.</li>
-        <li>Stellody's packaged build bundles an FFmpeg build that includes GPL components; those stay under the GPL.</li>
+        <li>Some projects also use GPL or AGPL libraries that I cannot license to you. A closed-source product would have to replace them or license them from their own authors:
+          <ul class="nested">
+            <li>NarrateX: libraries including PyMuPDF and EbookLib (AGPL-3.0), phonemizer and eSpeak NG (GPL-3.0).</li>
+            <li>Postal Gambit: python-chess (GPL-3.0).</li>
+            <li>Stellody: mutagen and an FFmpeg build that includes GPL components.</li>
+            <li>BuildPilot: Slint, used under its GPL-3.0 licence. Its makers offer other licences.</li>
+          </ul>
+        </li>
       </ul>
 
       <h2 class="section">Projects on offer</h2>
